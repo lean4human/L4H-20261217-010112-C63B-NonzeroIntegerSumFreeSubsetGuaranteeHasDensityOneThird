@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010112-C63B-NonzeroIntegerSumFreeSubsetGuaranteeHasDensityOneThird",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7402d41105d6499b70ca18999af1508e099e8c69a9cf223563ac7268b576fdfa",
+      "source": {
+        "revision": "55194af4eaf793d2bacb82443be883d1f6f69169",
+        "path": "README.md",
+        "sha256": "202a5f9db3580fb49304575459f273f9989975994575add8f1d22190e6a8cc2e",
+        "authors": [
+          "Sean Eberhard",
+          "Ben Green",
+          "Freddie Manners"
+        ],
+        "locator": "Section 1, Theorem 1.1 and its preceding definition and lower bound. Annals of Mathematics, pages 621–622.",
+        "prior_credit": "Paul Erdős proved the one-third lower bound. Eberhard, Green and Manners proved a matching leading-order upper bound using sets of positive integers. Their construction yields a triple with distinct elements in any subset above the asymptotic threshold."
+      },
+      "reading": {
+        "en": {
+          "statement": "The guaranteed size satisfies $f(n)=\\frac{n}{3}+o(n)$ as $n\\to\\infty$. Equivalently, $\\lim_{n\\to\\infty}f(n)/n=\\frac{1}{3}$.",
+          "title": "Asymptotic one-third guarantee for sum-free subsets of nonzero integers",
+          "value": "This identifies the limiting guaranteed fraction of any finite set of nonzero integers that can be retained in a sum-free subset."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，保证大小满足 $f(n)=\\frac{n}{3}+o(n)$。等价地，$\\lim_{n\\to\\infty}f(n)/n=\\frac{1}{3}$。",
+          "title": "非零整数集的无和子集保证比例趋于三分之一",
+          "value": "这个结果确定了在任意非零整数集中保证能保留为无和子集的极限比例。"
+        }
+      }
+    }
+  }
 }
